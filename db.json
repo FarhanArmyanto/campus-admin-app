@@ -1,0 +1,117 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nama": "Administrator",
+      "username": "admin",
+      "password": "12345",
+      "role": "admin",
+      "permissions": [
+        "dashboard",
+        "mahasiswa",
+        "dosen",
+        "matakuliah",
+        "users"
+      ]
+    },
+    {
+      "id": "2",
+      "nama": "Operator Kampus",
+      "username": "operator",
+      "password": "12345",
+      "role": "operator",
+      "permissions": [
+        "dashboard",
+        "mahasiswa",
+        "matakuliah"
+      ]
+    },
+    {
+      "id": "3",
+      "nama": "Staff Akademik",
+      "username": "staff",
+      "password": "12345",
+      "role": "staff",
+      "permissions": [
+        "dashboard",
+        "mahasiswa"
+      ]
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id": "1",
+      "nim": "A11.2023.15089",
+      "nama": "Farhan Armyanto",
+      "prodi": "Teknik Informatika",
+      "maxSks": 12
+    },
+    {
+      "id": "2",
+      "nim": "A11.2023.15090",
+      "nama": "Ahmad Fauzan",
+      "prodi": "Sistem Informasi",
+      "maxSks": 12
+    },
+    {
+      "id": "3",
+      "nim": "A11.2023.15091",
+      "nama": "Nabila Putri",
+      "prodi": "Teknik Informatika",
+      "maxSks": 16
+    }
+  ],
+  "dosen": [
+    {
+      "id": "1",
+      "nidn": "001",
+      "nama": "Dr. Budi Santoso",
+      "email": "budi@gmail.com",
+      "nohp": "08123456789",
+      "maxSks": 12
+    },
+    {
+      "id": "2",
+      "nidn": "002",
+      "nama": "Dr. Andi Wijaya",
+      "email": "andi@gmail.com",
+      "nohp": "08129876543",
+      "maxSks": 12
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": "1",
+      "kode": "IF101",
+      "nama": "Pemrograman Web",
+      "sks": 3,
+      "semester": 4
+    },
+    {
+      "id": "2",
+      "kode": "IF102",
+      "nama": "Basis Data",
+      "sks": 3,
+      "semester": 4
+    },
+    {
+      "id": "3",
+      "kode": "IF103",
+      "nama": "Pemrograman Sisi Klien",
+      "sks": 4,
+      "semester": 6
+    }
+  ],
+  "kelas": [
+    {
+      "id": "1",
+      "kode": "KLS001",
+      "nama": "Kelas Pemrograman Web A",
+      "jurusan": "Teknik Informatika",
+      "matakuliahId": "1",
+      "dosenId": "1",
+      "mahasiswaIds": ["1", "2"]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
